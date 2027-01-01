@@ -62,13 +62,13 @@ data/runbooks/          sample runbooks (replace with your own)
 tests/  eval/           tests and retrieval evaluation
 ```
 
-## Limitations (be upfront about these in interviews)
+## Limitations 
 - Service status is simulated in memory; real use would call a monitoring API.
 - Retrieval is keyword-based TF-IDF. A natural upgrade is embeddings plus a vector store.
 - The approval queue is in memory and resets on restart; production would persist it and add per-user identity.
 - The eval set is small (10 questions) and written by the author, so treat the numbers as a smoke test.
 
-## Ideas to extend (each makes a stronger resume bullet)
+## Ideas to extend 
 1. Swap TF-IDF for embeddings and compare hit@k in the eval.
 2. Persist approvals in PostgreSQL with SQLAlchemy and record who approved.
 3. Add a React page that lists pending approvals with Approve/Deny buttons.
