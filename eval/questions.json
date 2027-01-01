@@ -1,0 +1,12 @@
+[
+  {"q": "payments api error rate is above 5 percent, what should I check first?", "source": "payments-api", "heading": "High error rate"},
+  {"q": "when is it okay to restart payments-api?", "source": "payments-api", "heading": "Restart procedure"},
+  {"q": "restart did not fix the errors, who do I page?", "source": "payments-api", "heading": "Escalation"},
+  {"q": "getting too many connections errors from the database", "source": "orders-db", "heading": "Connection pool exhaustion"},
+  {"q": "read queries return stale data, replica is behind", "source": "orders-db", "heading": "Replica lag"},
+  {"q": "primary database is unreachable, should we fail over?", "source": "orders-db", "heading": "Failover"},
+  {"q": "how do I roll back a bad release?", "source": "deploy", "heading": "Rollback procedure"},
+  {"q": "what must pass before promoting a canary to full traffic?", "source": "deploy", "heading": "Canary checks"},
+  {"q": "spike in 401 responses from the auth service", "source": "auth-service", "heading": "Token validation failures"},
+  {"q": "a certificate is about to expire and has not renewed", "source": "auth-service", "heading": "Certificate expiry"}
+]
